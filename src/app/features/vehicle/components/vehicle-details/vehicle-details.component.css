@@ -1,0 +1,11 @@
+.image-card img {
+  height: 140px;
+  object-fit: cover;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.image-card img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}

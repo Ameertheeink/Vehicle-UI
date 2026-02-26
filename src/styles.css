@@ -1,0 +1,89 @@
+/* ===== Variables ===== */
+:root {
+  --bg-color: #f8f9fa;
+  --primary-color: #191970; /* Midnight Blue */
+  --secondary-color: #D1D1D1; /* Light Gray */
+  --half-white: #F5F5F5;
+  --vibrant-blue: #007AFF;
+  --alert-red: #FF3B30;
+  --safe-green: #34C759;
+  --warning-orange: #FF9500;
+  --navbar-height: 60px;
+  --sidebar-width: 250px;
+}
+
+/* ===== Reset ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  overflow-x: hidden;
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-color);
+  line-height: 1.6;
+  color: #212529;
+}
+
+/* Remove list styling */
+ul, ol {
+  list-style: none;
+}
+
+/* Remove default link styling */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  background-color: var(--primary-color);
+  height: var(--navbar-height);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link {
+  color: white;
+}
+
+/* ===== Sidebar ===== */
+.sidebar {
+  width: var(--sidebar-width);
+  height: calc(100vh - var(--navbar-height));
+  overflow-y: auto;
+  flex-shrink: 0;
+  background-color: var(--secondary-color);
+  box-shadow: 2px 0 6px rgba(25,25,112,0.1);
+}
+
+.sidebar .nav-link {
+  color: var(--primary-color);
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.sidebar .nav-link:hover {
+  color: var(--vibrant-blue);
+}
+
+/* ===== Main Content ===== */
+.main-content {
+  flex-grow: 1;
+  padding: 1rem;
+  height: calc(100vh - var(--navbar-height));
+  overflow-y: auto;
+  background-color: var(--half-white);
+}
+
+ngx-loading-bar {
+  --loading-bar-color: #191970;
+  --loading-bar-height: 4px;
+}

@@ -1,0 +1,66 @@
+/* ===== Variables ===== */
+:root {
+  --navbar-height: 60px;
+  --sidebar-width: 250px;
+  --primary-color: #191970; /* Midnight Blue */
+  --secondary-color: #D1D1D1; /* Light Gray */
+  --half-white: #F8F8F8;
+  --vibrant-blue: #007AFF;
+  --alert-red: #FF3B30;
+  --safe-green: #34C759;
+  --warning-orange: #FF9500;
+}
+
+/* ===== Reset ===== */
+html, body {
+  height: 100%;
+  margin: 0;
+  overflow-x: hidden;
+  font-family: 'Inter', sans-serif;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  background-color: var(--primary-color);
+  height: var(--navbar-height);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Navbar text */
+.navbar .navbar-brand,
+.navbar .nav-link {
+  color: white;
+}
+
+/* ===== Sidebar ===== */
+.sidebar {
+  width: var(--sidebar-width);
+  height: calc(100vh - var(--navbar-height));
+  overflow-y: auto;  /* scroll only if content exceeds sidebar */
+  flex-shrink: 0;
+  background-color: var(--half-white);
+  box-shadow: 2px 0 6px rgba(25,25,112,0.1); /* subtle shadow */
+}
+
+/* Sidebar links */
+.sidebar .nav-link {
+  color: var(--primary-color);
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+/* Sidebar link hover */
+.sidebar .nav-link:hover {
+  color: var(--vibrant-blue);
+}
+
+/* ===== Main Content ===== */
+.main-content {
+  flex-grow: 1;
+  padding: 1rem;
+  height: calc(100vh - var(--navbar-height));
+  overflow-y: auto;  /* scroll only if content exceeds main area */
+  background-color: var(--half-white);
+}
